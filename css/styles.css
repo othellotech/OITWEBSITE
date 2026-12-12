@@ -2856,3 +2856,97 @@ html {
 .location-contact li { min-width: 0; }
 .location-contact li span { min-width: 0; overflow-wrap: break-word; }
 .location-contact li a { overflow-wrap: break-word; }
+
+
+/* =====================================================================
+   HOMEPAGE RESTRUCTURE (round 5): hero message, formats, CTAs, About, Visit video
+   ===================================================================== */
+
+/* ---------- Hero ---------- */
+.hero-headline { max-width: 18em; }
+.hero-content { gap: var(--spacing-md); max-width: 860px; }
+.hero-subtitle { max-width: 700px; font-size: 1.1rem; }
+.hero-message {
+  width: 100%; max-width: 740px; text-align: left;
+  background: rgba(10, 20, 60, 0.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.22); border-left: 4px solid var(--primary-yellow);
+  border-radius: 18px; padding: 24px 28px;
+}
+.hero-message p { color: #e8eefc; font-size: 1.02rem; line-height: 1.7; margin: 0 0 12px; }
+.hero-message strong { color: #fff; font-weight: 700; }
+.hero-message__lead { font-size: 1.2rem !important; font-weight: 700; color: #fff !important; }
+.hero-message__key { font-size: 1.08rem !important; }
+.hero-message__key strong { color: var(--primary-yellow); }
+.hero-message__intro { margin-top: 16px !important; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.2); font-weight: 600; color: #fff !important; }
+.hero-checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.hero-checklist li { display: flex; gap: 12px; align-items: flex-start; color: #e8eefc; font-size: 1rem; line-height: 1.6; }
+.hero-checklist i { color: var(--primary-yellow); font-size: 1.15rem; margin-top: 4px; flex: 0 0 auto; }
+.hero-checklist strong { color: #fff; }
+.btn-lg { padding: 18px 38px; font-size: 1.05rem; letter-spacing: 0.02em; }
+.btn-wrap { white-space: normal; text-align: center; justify-content: center; }
+@media (max-width: 600px) {
+  .hero-message { padding: 18px 16px; border-radius: 14px; }
+  .hero-message p, .hero-checklist li { font-size: 0.96rem; }
+  .hero-message__lead { font-size: 1.1rem !important; }
+  .btn-lg { padding: 16px 22px; font-size: 0.98rem; width: 100%; }
+  .hero-cta .btn-lg { width: 100%; }
+}
+
+/* ---------- Training formats band + card notes ---------- */
+.format-band { max-width: 980px; margin: 0 auto var(--spacing-xl); padding: 22px 24px; text-align: center; background: var(--white); border: 1px solid var(--gray-200); border-radius: 16px; box-shadow: var(--shadow-sm); }
+.format-band__title { font-size: 1.05rem; font-weight: 800; color: var(--primary-blue); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 14px; }
+.format-chips { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.format-chips li { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 999px; background: var(--gray-100); color: var(--gray-800); font-weight: 600; font-size: 0.92rem; text-align: left; }
+.format-chips li i { color: var(--primary-blue); font-size: 1.05rem; }
+.format-chips li small { display: block; font-size: 0.72rem; font-weight: 600; color: #7a5c00; line-height: 1.2; }
+.format-chips li.is-primary { background: rgba(255, 215, 0, 0.22); border: 1px solid var(--primary-yellow); }
+.format-band p { margin: 0 auto; max-width: 760px; color: var(--gray-700); font-size: 0.95rem; line-height: 1.65; }
+.course-format-note { font-size: 0.82rem !important; color: var(--gray-600) !important; margin: -6px 0 0 !important; line-height: 1.5; }
+.course-format-note i { color: var(--primary-blue); margin-right: 4px; }
+
+/* ---------- Programmes: help + admission CTA ---------- */
+.courses-help { margin: var(--spacing-xl) auto 0; max-width: 820px; text-align: center; padding: 30px 26px; border-radius: 18px; background: linear-gradient(135deg, rgba(30, 64, 175, 0.07), rgba(255, 215, 0, 0.16)); border: 1px solid var(--gray-200); }
+.courses-help h3 { font-size: 1.4rem; font-weight: 800; color: var(--gray-900); margin: 0 0 6px; }
+.courses-help p { color: var(--gray-700); font-size: 1.05rem; margin: 0; }
+.courses-help .cta-row { margin-top: 20px; }
+
+/* ---------- About: centred, concise ---------- */
+.about-intro.about-intro--centered { max-width: 780px; text-align: center; margin-left: auto; margin-right: auto; }
+.about-intro--centered p { font-size: 1.06rem; line-height: 1.8; color: var(--gray-700); margin-bottom: 14px; }
+.about-intro--centered p strong { color: var(--gray-900); }
+.about-intro--centered a { color: var(--primary-blue); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.about-section .about-vision-note { margin-top: var(--spacing-lg); }
+
+/* ---------- Visit OIT: location and facilities video ---------- */
+.visit-section { background: var(--gray-50); }
+.visit-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--spacing-2xl); align-items: center; }
+.visit-text .section-title { text-align: left; margin-bottom: 12px; }
+.visit-text .section-description { text-align: left; margin: 0 0 18px; }
+.visit-facts { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
+.visit-facts li { display: flex; gap: 12px; align-items: flex-start; color: var(--gray-800); line-height: 1.55; }
+.visit-facts i { color: var(--primary-blue); margin-top: 4px; width: 18px; text-align: center; flex: 0 0 auto; }
+.visit-video { display: flex; justify-content: center; }
+.visit-video .story-card { width: 100%; max-width: 310px; }
+.visit-video .story-image { height: 340px; }
+@media (max-width: 899px) {
+  .visit-grid { grid-template-columns: 1fr; gap: var(--spacing-xl); }
+  .visit-text { text-align: center; }
+  .visit-text .section-title, .visit-text .section-description { text-align: center; }
+  .visit-facts { justify-items: center; }
+  .visit-facts li { text-align: left; }
+}
+
+/* ---------- Admission note ---------- */
+.register-format-note { margin: 18px 0 0; font-size: 0.95rem; line-height: 1.6; color: rgba(255, 255, 255, 0.92); }
+.register-format-note i { color: var(--primary-yellow); margin-right: 6px; }
+.register-format-note strong { color: #fff; }
+
+.nowrap { white-space: nowrap; }
+.hero-headline { font-size: clamp(1.85rem, 4.4vw, 3.1rem); }
+.hero-message { padding: 20px 26px; }
+.hero-message p { margin-bottom: 9px; }
+.visit-text .section-description { max-width: none; padding: 0; margin-left: 0; margin-right: 0; }
+.visit-text .section-badge { margin-bottom: 14px; }
+@media (max-width: 899px) { .visit-text .section-description { margin-left: auto; margin-right: auto; max-width: 560px; } }
+.visit-video .story-image.is-video { height: auto; width: 100%; }
+.visit-video .story-image.is-video.is-short { max-height: none; }

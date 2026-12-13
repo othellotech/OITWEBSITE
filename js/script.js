@@ -1040,10 +1040,6 @@ function showError(message) {
       '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' +
       '<button type="button" class="story-video-close" aria-label="Close video">&times;</button>';
     box.querySelector('.story-video-close').addEventListener('click', () => stopInlineVideo(card));
-    const fb = document.createElement('a');
-    fb.className = 'story-video-fallback'; fb.href = videoUrl; fb.target = '_blank'; fb.rel = 'noopener noreferrer';
-    fb.textContent = 'Trouble playing? Watch on YouTube';
-    box.insertAdjacentElement('afterend', fb);
     if (storiesGrid) storiesGrid.classList.add('has-playing');
   };
 
